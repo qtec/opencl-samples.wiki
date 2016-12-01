@@ -56,7 +56,7 @@ Setting up opencl-headers-dev (1.2-r7.12) ...
 
 * Navigate to the folder and run make
 ```bash
-qtec@qt5022-fglrx:~# cd opencl-samples/i420
+qtec@qt5022-fglrx:cd opencl-samples/i420
 qtec@qt5022-fglrx:~/opencl-samples/i420# make
 ```
 
