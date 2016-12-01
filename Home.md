@@ -36,6 +36,23 @@ remote: Total 16 (delta 3), reused 11 (delta 2), pack-reused 0
 Unpacking objects: 100% (16/16), done.
 Checking connectivity... done.
 ```
+* Install the application dependencies
+```bash
+qtec@qt5022-fglrx:/usr/include/CL# apt-get install opencl-headers-dev
+Reading package lists... Done
+Building dependency tree       
+Reading state information... Done
+The following NEW packages will be installed:
+  opencl-headers-dev
+0 upgraded, 1 newly installed, 0 to remove and 592 not upgraded.
+Need to get 0 B/43.5 kB of archives.
+After this operation, 0 B of additional disk space will be used.
+Selecting previously unselected package opencl-headers-dev.
+(Reading database ... 42757 files and directories currently installed.)
+Preparing to unpack .../opencl-headers-dev_1.2-r7.12_all.deb ...
+Unpacking opencl-headers-dev (1.2-r7.12) ...
+Setting up opencl-headers-dev (1.2-r7.12) ...
+```
 
 * Navigate to the folder and run make
 ```bash
